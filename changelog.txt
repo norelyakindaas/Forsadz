@@ -1,0 +1,323 @@
+Liste des évolutions
+--- Wampserver 3.4.0
+- Support PHP 8.5.0
+- Correction mode FCGI pour phpsysinfo
+- Correction de quelques petits défauts.
+Pour utiliser ou désactiver MariaDB ou MySQL Clic-Droit -> Aide -> Aide MariaDB-MySQL
+
+--- Wampserver 3.3.8
+- Apache support de ThreadsPerChild et ThreadLimit.
+- Procédure de création des liens symboliques réécrite.
+- Gestion de php_admin_value supportée en mode FCGID
+- Regroupement gestionnaires de bases de données
+- Correction d'une vulnérabilité LPE (une mauvaise configuration peut permettre un RCE). Merci à Harrison N.
+- Correction de quelques petits défauts.
+
+--- Wampserver 3.3.7
+- Support PHP 8.4.0
+- Correction de quelques petits défauts
+
+--- Wampserver 3.3.6
+- Support mode HTTPS SSL "manuel" via Options de Tray Menu Manager
+- PHP 8.1.29 pour les scripts internes Wampserver
+- Mises à jour des textes d'aide
+- Correction de quelques petits défauts
+
+--- Wampserver 3.3.5
+- Autoriser mode HTTPS pour localhost
+- Correction de quelques petits défauts
+
+--- Wampserver 3.3.4
+- Masquer les fenêtres de commande au démarrage - Merci à seaatif
+- Aide Le besoin de VirtualHost
+- Tray Menu Manager remplace Aestan Tray Menu
+- Correction de quelques petits défauts
+
+--- Wampserver 3.3.3
+- Amélioration affichage Aide
+- Possibilité afficher fichiers PDF et RTF
+
+--- Wampserver 3.3.2
+- Support du mode HTTPS SSL
+- Outil pour créer des VirtualHost https à partir de VirtualHost existants
+- Option de démarrer Wampserver au démarrage de Windows
+- Possibilité de modifier quelques paramètres de configuration de PhpMyAdmin
+- Suppression de la vérification d'un chemin PHP dans les variables d'environnement. Plus nécessaire avec PHPIniDir dans httpd.conf
+- Remaniement gestion des VirtualHost
+- Suppression de la possibilité de "copier fichier" à la place des liens symboliques
+- Correction défaut gestion openssl 1.1.1/3.1.x
+- Amélioration gestion module Apache fcgid_module
+- Support PHP 8.3.0
+- Correction de quelques petits défauts
+
+--- Wampserver 3.3.1
+- Amélioratin Windows Parameter Region, Administration, Beta utf-8
+- Amélioration Redémarrer de zéro
+- Amélioration gestion Apache openssl 1.1.1/3.0.7
+- Suppression section [phpCli] dans wampmanager.conf
+
+--- Wampserver 3.3.0
+- Support PHP 8.2.0
+- Support Paramètre Windows Région, Administration, Beta utf-8
+- Changer le navigateur Wampserver par menu
+- Suppression changement version PHP CLI
+- Correction de quelques petits défauts
+
+--- Wampserver 3.2.9
+- Amélioration support PHP FCGI
+- Amélioration gestion fichier wampmanager.ini
+  Suppression de très nombreuses lignes par le nouveau Flags: appendsection de l'action Multi de Aestan Tray Menu
+- Amélioration de la gestion des services wampapache(64), wampmysqld(64) et wampmariadb(64) par l'utilisation systématique du Flags: waituntilterminated
+- Écran d'initialisation du démarrage.
+- Visualisation au démarrage des services Actifs et Inactifs.
+- Correction bogues mineures
+
+--- Wampserver 3.2.8
+- Correction bogues mineures
+- Support de fcgid_module Apache
+- Possibilité d'avoir différentes versions de PHP pour chaque VirtualHost
+- Possibilité d'ajouter ou de supprimer le support FCGI pour chaque VirtualHost et Alias
+- Possibilité de changer la version de PHP pour chaque VirtualHost et Alias
+- Support de l'IP 'link local' pour les projets sur la page d'accueil
+
+--- Wampserver 3.2.7
+- Correction défauts affichage
+- Correction bogues mineures
+- Mise à jour fichiers de langues : Roumain et Chinois
+- Possibilité d'afficher les ports vérouillés par le système
+
+--- Wampserver 3.2.6
+- Support PHP 8.1
+- Amélioration default_file services MySQL et MariaDB
+- Support de Graceful Restart Apache
+- Redémarrage Wampserver en un clic
+- Affichage date/heure du dernier démarrage
+- Comparaison des configurations Apache
+- Possibilité de copier la configuration Apache lors du changement de version
+  LoadModule - Include - Listen port - httpd-vhosts.conf - httpd-ssl.conf
+  openssl.cnf - dossier apache2.4.xx\conf\Certs\ si existant
+- Possibilité de restaurer httpd.conf et httpd-vhosts.conf
+  sauvegardés lors de l'installation d'une version Apache
+- Amélioration affichage fenêtres de commande
+- Possibilité de vérifier les mises à jour Wampserver, Aestan Tray Menu, Apache, PHP, MySQL, MariaDB, etc.
+
+--- Wampserver 3.2.5
+- Voir toutes les versions de PhpMyAdmin dans un sous-menu
+- Vérifier la version PhpMyAdmin par rapport à la version PHP
+- Icônes pour PhpMyAdmin et Adminer
+- Option pour voir dossier www dans le menu
+- Amélioration mise en page pour pages accueil et ajouter un VirtualHost
+- Ajouter CMD /D /C aux fenêtres de commande pour éviter l'exécution automatique de clés de registre
+- Gestion Alias (Menu Apache -> Répertoire Alias) Possibilité de supprimer le dossier associé à un Alias.
+- Outil d'affichage des Includes Apache
+- Outil de vérification des correspondances Alias <-> Directory
+- Outil de vérification fichier dll xDebug inutilisés
+
+--- Wampserver 3.2.4
+- Support PHP 8
+- Support xDebug 3
+- Corrections de petits défauts de code
+- Corrections cosmétiques
+
+--- Wampserver 3.2.3
+- Support PHP 8
+- Améliorer le contrôle de l'état des services BINARY PATH NAME
+- Améliorer Créer des définitions de TextMenu
+- Prise en charge de la commande Windows SC pour les services mysql et mariadb
+- Améliorer la vérification du ServerName IDNA
+- Améliorer l'affichage de error_reporting PHP
+
+--- Wampserver 3.2.2
+- Aestan Tray Menu - Support PromptText multiligne
+- Function de support PromptText multiligne
+- Affichage tailles des fichiers log
+- Nettoyage code obsolète
+- Suppression fonctions inutiles
+- Suppression des redondances
+- Améliorations diverses et varièes
+
+--- Wampserver 3.2.1
+- Améliorer la réinstallation de tous les services
+- Vérifiez le SERVICE_START_NAME pour tous les services
+- Voir l'erreur Observateur d'événements Apache Service si non démarré
+- Ajouter fichier refreshVerifyFiles.php
+- Correction du SGBD par défaut s'il n'y en a pas
+- Affichage clair du SGBD par défaut
+- Fixer le premier date.timezone dans les sous-menus
+- ThreadStackSize ajouté dans httpd.conf
+- Affichage de quelques paramètres Apache
+- Améliorer nettoyage automatique fichiers de logs
+- Aestan Tray Menu - Support items menu de type texte
+
+--- Wampserver 3.2.0
+- Aestan Tray Menu (Wampmanager.exe) redéveloppement intégral
+  Compilé avec Delphi 10.3.1 Community Edition
+  Librairie BlueCave mise à jour pour les Bpl Types 260.
+  Librairie Jcl et Jvcl : suivies par leurs auteurs.
+  Librairie annexe Inno Setup maintenue par son auteur.
+  Version 32 bit et version 64 bit de Aestan Tray Menu
+- Support PHP 7.4
+- Amélioration gestion des variables Apache
+- Amélioration gestion des fichiers de langue
+- Amélioration réinstallation des services
+- Outil de vérification des liens symboliques
+- Possibilité de tracer les processus Wampmanager
+- Vérifie compilations Visual C++ 2019
+- Vérifie Thread Safe (TS) pour toutes les versions PHP
+- Fonction write_file à la place de fopen, fwrite, fclose
+- Amélioration des recherches de processus et PID
+- Options obsolètes plus supportées : Online/Offline, Change Service Names et Ajouter localhost dans url
+
+--- Wampserver 3.1.9
+- Correction d'un problème de création de VirtualHost (CVE-2019-11517). Merci à Imre Rad
+- Avertissement si variables Apache non trouvées
+- Amélioration de la vérification de l'état des services
+- Support VirtualHost IDNA (Internationalized Domain Names in Applications) ServerName
+- Possibilité de sauvegarde fichier hosts avant modification (Paramètres Wamp)
+- Ré-écriture non systématique de certains fichiers
+
+--- Wampserver 3.1.8
+- Utilisation de PHPIniDir "${APACHE_DIR}/bin" dans httpd.conf
+Plus d'avertissement si la variable d'environnement PATH contient un chemin sur Wamp ou une version de PHP.
+- Mise à jour fichiers de langue spanish - Merci à Raphy
+
+--- Wampserver 3.1.7
+- Remplacer les images locales intégrées en base64 par img/xxx.yyyy
+- Ne pas changez le port des VirtualHost lors du changement de version d'apache
+
+--- Wampserver 3.1.6
+- Vérification Define Apache et ajout Define SRVROOT si non existant
+- Le service dnscache n'est plus utilisé
+- Ne pas créer de liens symboliques pour libcrypto-1_1.dll, libssl-1_1.dll,
+  libcrypto-1_1-x64.dll libssl-1_1-x64.dll
+- Nouveau dossier : wamp(64)/bin/apache/original_libcrypto_libssl/
+  contenant les fichiers originaux libcrypto et libssl ci-dessus
+  pour les versions Apache 2.4.26 à 2.4.37 32 & 64 bit
+- Préparation pour supporter PHP 7.3
+
+--- Wampserver 3.1.5
+- Correction d'une vulnérabilité de sécurité (XSS) trouvée par Franciny Salles dans index.php
+- Possibilité de copier des fichiers au lieu d'un lien symbolique
+- Variable originale d'Apache ${SRVROOT} prise en compte.
+- Limites des ports MySQL et MariaDB par variable
+
+--- Wampserver 3.1.4
+- Vérification des noms des services MySQL et MariaDB
+- Vérification existence exécutables définis comme navigator et editor
+- Correction défaut de Mettre Offline après Online
+- Vérification ServerName avec tld .dev
+- Service dnscache non utilisé si défini NOT_STOPPABLE
+- Possibilité de créer un Rapport de Configuration de Wampserver
+- Possibilité de nettoyage automatique des fichiers de log
+Si plus de 1000 lignes (paramétrable) réduction aux 50 (paramétrale) dernière lignes
+- Possibilité de nettoyage automatique du dossier tmp
+Si plus de 1000 fichiers (paramétrable) suppression des fichiers
+- Correction bug creation VirtualHost si Apache utilise un port différent de 80
+- Correction bug : suppression de ':port N°' dans $virtualHost['FirstServerName']
+
+--- Wampserver 3.1.3
+- Correction vulnérabilité (CRSF) trouvée par Vipin Chaudhary page add_vhost.php - L'ID CVE est CVE-2018-8817
+- Correction service MariaDB à la place de MySQL (Réinstaller les services)
+- Vérifier les Listen Port au changement de version Apache
+- Remplacements de | FIND par | FINDSTR en ligne de commande Windows
+- Correction erreurs typographiques
+
+--- Wampserver 3.1.2
+- Correction d'une vulnérabilité de sécurité trouvée par Vipin Chaudhary dans la page add_vhost.php - L'ID CVE est CVE-2018-8732.
+  Cross site scripting (XSS) même si le serveur et l'hôte local utilisent la directive Apache "Require local".
+- Correction bug : localhost sur port différent de 80
+- Correction bug : Changement version PHP CLI si une seule version PHP
+- Outils : Réinstaller tous les services
+- Outils : Possibilité d'ajouter des Listen Port à Apache
+- Outils : Amélioration de Vérifier compilateurs...
+- Possibilité de prompt personnalisés pour les consoles MySQL et MariaDB
+- Possibilité de choisir l'utilisateur pour les consoles MySQL et MariaDB
+
+--- Wampserver 3.1.1
+- Support de PHP 7.2.0
+- Support de PHP 7.2.0+ pour extension=dba à la place de extension=php_dba.dll
+- Vérification présence fichiers dll pour zend_extensions
+- Correction bug dans vérification VirtualHost ServerName
+- Outil pour inverser le SGBD par défaut (MySQL <-> MariaDB)
+- Outil pour changer la version CLI de PHP
+- Fenêtre de commande sur les dossier bin Apache, MySQL et MariaDB
+- Choix affichage PhpMyAdmin et/ou Adminer dans menu
+
+--- Wampserver 3.1.0
+- Pas d'appels PhpMyAdmin ou Adminer si pas Mysql ni MariaDB
+- Correction bug : check symlinks avec strtolower
+- Versions Apache, PHP, MySQL, MariaDB, PhpMyAdmin dans menus
+- Support de sql-mode pour MariaDB
+- Correction bug remplacer mysqlService par mariadbService
+- php.exe pour refreshSymlink.php à la place de php-win.exe
+
+--- Wampserver 3.0.9
+- Correction Bug fichier scripts/testPort.php
+- Correction Bug replacement de
+  $range = '127.0.0.2-127.255.255.255'; par $range = '127.0.0.1-127.255.255.255';
+- Support des extensions zend_extension On/Off
+- État des services RUNNING or STOPPED
+- Clarification des explications ServerName
+
+--- Wampserver 3.0.8
+- Correction Bug : Changement version MariaDB
+- Possibilité de désactiver MySQL
+- Possibilité de désactiver MariaDB
+- Possibilité de fonctionner uniquement avec Apache et PHP, sans SGBD.
+- Possibilité d'utiliser MariaDB à la place de MySQL
+
+--- Wampserver 3.0.7
+- Possibilité de plusieurs Apache listen ports
+- Vérifie VirtualHost avec port autre que 80
+- Le module Apache authz_host_module ne peut pas être supprimé
+- Ajouté paramètre PHP max_input_vars
+- Ajouté Menu item Ajouter un VirtualHost
+- Ajoutés items de menu liens sur les Documentations
+- Correction d'erreurs de frappe
+- Support de MariaDB
+
+--- Wampserver 3.0.6
+- Ajouté paramètre NotCheckVirtualHost
+- Test des liens symboliques
+- Modifications possibles des directives de php.ini comme date.timezone, memory_limit, max_execution_time, etc. par les sous-menus Wampmanager avec possibilité de personnaliser les valeurs- Add parameter NotCheckVirtualHost
+- Possibilité de sous-menu Alias
+- Possibilité de modifier certains paramètres MySQL
+- Possibilité de supprimer les versions Apache, PHP and MySQL non utilisées
+- Nouveau fichier wamp\bin\apache\apache2.4.xy\wampdefineapache.conf contenant les variables (Define) Apache avec la même syntaxe qu'un fichier ini.
+- Vérification des variables Apache dans DocumentRoot et Directory.
+
+--- Wampserver 3.0.5
+- Ajouter édition fichier httpd-vhosts.conf dans le sous-menu Apache
+- Ajouter Test ordre DNS dans le sous-menu Clic-Droit Outils
+- Ajouter 57 pour les liens symboliques à partir de PHP 7.0.6
+- Tableau $phpParamsNotOnOff pour paramètres PHP qui sont ni on ni off
+- Ajouter paramètre pour ne pas tester les ServerName dupliqués
+- Possibilité de supprimer des VirtualHost
+- Possibilité de copier les VirtualHost au changement de version Apache
+- Possibilité de VirtualHost par IP
+
+--- Wampserver 3.0.4
+- Mises à jour et ajout de fichiers de langue
+- Possibilités de copier le résultats des outils dans le presse-papier
+- Clic-Droit Rafraîchir reconstruit aussi les liens symboliques
+- Corrections de petits défauts
+
+--- Wampserver 3.0.3
+- Affichage des versions utilisées dans A propos
+- Clé de registre Uninstall renommée {wampserver32} ou {wampserver64}
+
+--- Wampserver 3.0.2
+Correction bug dans le changement de port pour MySQL qui ne fonctionnait pas avec PHP 7
+
+--- Wampserver 3.0.1
+- Fichiers de langue séparés pour index.php et add_vhost.php
+- Les pages d'accueil et add_vhost utilisent la langue définie dans Wampmanager si le fichier afférent existe dans wamp\www\wamplangues\
+- Support de Apache 2.2.x
+- Test du nom des services et modifications éventuelles des fichiers afférents.
+- Amélioration de certaines fonctions
+- Support de Edge pour Windows 10
+Pour choisir Edge comme navigateur par défaut, dans le fichier wamp/wampmanager.conf remplacer la définition du navigateur, par exemple :
+navigator ="J:/Com/Net/Firefox/firefox.exe"
+par
+navigator="Edge"
+Nota : Ne fonctionnera que pour Windows 10. Si vous choisissez Edge dans une autre version de Windows, c'est Internet Explorer qui sera utilisé.
